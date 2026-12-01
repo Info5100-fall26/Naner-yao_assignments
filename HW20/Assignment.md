@@ -1,0 +1,18 @@
+## Why is application security needed?
+- Attacks are growing fast. The 2025 Global Threat Report cites a 442% rise in phishing and a fastest breakout time of 51 seconds. Breaches such as Target, Coca-Cola and Vietnam Airlines show that unprotected applications lead to stolen sensitive data, financial loss and reputational damage.
+## What are major security logging monitoring access and failures?
+- These are vulnerabilities where a system fails to log or monitor security events, so attackers can gain access without being detected. The main failures are not logging important events (e.g., failed logins), not monitoring logs for suspicious activity, not keeping logs long enough, having no process to review and respond to logs, and insecure logging systems. The average breach goes undiscovered for about 200 days.
+## How to protect against security logging monitoring access and failures?
+- Log all critical security events, such as authentication, access control and data changes. Store logs securely to prevent tampering. Review logs regularly with automated and manual checks. Set up real-time monitoring and alerts, create an incident response plan, and keep improving based on past incidents.
+## What are the major software security updates actions?
+- Apply patches to fix vulnerabilities, and install critical updates promptly, using automatic updates where possible. Test patches in a non-production environment before deploying them. Doing so prevents data breaches and helps meet regulatory compliance.
+## What are critical data validation principles?
+- Validate all input against expected data types, formats and ranges before processing it. Audit data regularly to find and correct anomalies. The goal is to keep data accurate, reliable and intact, and to prevent attacks such as injection.
+## Describe secure coding practices
+- Secure coding means writing code that minimizes vulnerabilities. Its core principles are security by design, least privilege and defense in depth. Key techniques include input validation, parameterized queries, strong authentication and authorization, secure password handling, safe error handling, secure dependencies, encryption, and code reviews with static analysis.
+## What is OWASP and its top 10 recommendations?
+- OWASP (Open Web Application Security Project) is a non-profit organization that provides free web security materials. Its Top 10 lists the most critical web application risks: (1) Broken Access Control, (2) Cryptographic Failures, (3) Injection, (4) Insecure Design, (5) Security Misconfiguration, (6) Vulnerable and Outdated Components, (7) Identification and Authentication Failures, (8) Software and Data Integrity Failures, (9) Security Logging and Monitoring Failures, (10) Server-Side Request Forgery (SSRF). OWASP recommends that companies build the list into their processes to reduce these risks.
+## What is data encryption and why is it needed?
+- Data encryption converts readable data (plaintext) into unreadable ciphertext using an algorithm, and only someone with the correct key can decrypt it. It is needed to protect the confidentiality of data, both in transit (e.g., HTTPS with SSL/TLS) and at rest, so that stolen data is useless to attackers.
+## How to do secure data storage?
+- Store data in encrypted form so it is protected when not in use, using full disk encryption for a whole device or file-level encryption for specific sensitive files. Manage the encryption keys securely and store only the sensitive data you really need.
