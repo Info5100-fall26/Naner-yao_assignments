@@ -3,12 +3,18 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MyFileApp",
+            "request": "launch",
+            "mainClass": "MyFileApp",
+            "projectName": ""
+        },
+        {
+            "type": "java",
             "name": "App",
             "request": "launch",
             "mainClass": "com.example.App",
             "projectName": "lab3"
         },
-        
         {
             "type": "java",
             "name": "ChatApp",
